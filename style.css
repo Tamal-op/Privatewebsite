@@ -1,0 +1,61 @@
+/* General Website Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #38a4ac;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Home Section */
+#home {
+    padding: 100px 0 !important;
+}
+
+#home h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #222;
+}
+
+#home p {
+    color: #832020;
+    font-size: 18px;
+}
+
+/* About Section */
+#about {
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 30px;
+
+    min-height: 400px;
+    padding: 30px;
+}
+
+/* Student Section */
+#students .card {
+    border: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+#contact {
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+}
